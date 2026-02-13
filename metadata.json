@@ -1,0 +1,7 @@
+{
+  "name": "Copy of PKV-Assistent Pro",
+  "description": "Eine hochmoderne mobile App für privat Krankenversicherte zur Verwaltung von Tarifen, Dokumentenscan mit KI-Analyse und einem intelligenten Gemini-basierten Leistungs-Chatbot.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
